@@ -1,0 +1,1 @@
+{"description":"make.fun entry: one line to your past self before that trade","engines":{"node":">=22"},"license":"MIT","name":"u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966-entry","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
